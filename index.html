@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>в сети — веб-агентство. Сайты, которые находят клиенты и нейросети</title>
+<meta name="description" content="Редизайн сайтов и AI/GEO-оптимизация: ваш бизнес в сети, его видят все — Яндекс, ChatGPT, Алиса, Gemini. Прототип «постраничное перелистывание».">
+<meta name="theme-color" content="#071f1c">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-scene="0">
+
+<!-- intro overlay: 1.7 s staged entrance -->
+<div id="intro" aria-hidden="true">
+  <img class="i-logo" src="assets/logo.png" alt="">
+  <i class="i-line"></i>
+  <div class="i-text">ваш бизнес в сети · <b>видят все</b></div>
+</div>
+
+<!-- global background: 3 bokeh layers crossfade & scale per scene -->
+<div id="bg" aria-hidden="true">
+  <div class="bg-img on" style="background-image:url(assets/bg/gen02.jpg)"></div>
+  <div class="bg-img" style="background-image:url(assets/bg/gen04.jpg)"></div>
+  <div class="bg-img" style="background-image:url(assets/bg/gen06.jpg)"></div>
+  <div class="bg-veil"></div>
+  <div class="bg-grain"></div>
+</div>
+
+<header id="hd">
+  <a class="brand" href="#hero" data-go="0" aria-label="в сети — на главный экран">
+    <img src="assets/logo.png" alt="в сети" width="40" height="40">
+    <span><b>в сети</b><small>веб-агентство</small></span>
+  </a>
+  <nav id="nav" aria-label="Разделы">
+    <a href="#services" data-go="3">Услуги</a>
+    <a href="#process" data-go="4">Процесс</a>
+    <a href="#cases" data-go="5">Кейсы</a>
+    <a href="#pricing" data-go="7">Тарифы</a>
+    <a href="#faq" data-go="8">FAQ</a>
+    <a href="#contacts" data-go="9">Контакты</a>
+  </nav>
+  <button id="burger" type="button" aria-label="Меню"><i></i><i></i><i></i></button>
+</header>
+
+<div id="menu" aria-label="Меню разделов">
+  <a href="#hero" data-go="0"><small>01</small>Главная</a>
+  <a href="#ai" data-go="1"><small>02</small>Нейросети</a>
+  <a href="#proof" data-go="2"><small>03</small>Доказательство</a>
+  <a href="#services" data-go="3"><small>04</small>Услуги</a>
+  <a href="#process" data-go="4"><small>05</small>Процесс</a>
+  <a href="#cases" data-go="5"><small>06</small>Кейсы</a>
+  <a href="#compare" data-go="6"><small>07</small>Сравнение</a>
+  <a href="#pricing" data-go="7"><small>08</small>Тарифы</a>
+  <a href="#faq" data-go="8"><small>09</small>FAQ</a>
+  <a href="#contacts" data-go="9"><small>10</small>Контакты</a>
+</div>
+
+<nav id="dots" aria-label="Экраны"></nav>
+<div id="counter" aria-hidden="true"><b>01</b><i></i><span>10</span></div>
+
+<main id="stage">
+
+  <!-- 0 HERO -->
+  <section class="scene hero fx-zoom" id="hero" data-title="Главная" data-bg="0">
+    <div class="scene__bg"></div>
+    <div class="scene__inner">
+      <div class="wrap hero-grid">
+        <div>
+          <h1 class="hero-title">
+            <span class="w"><span>Ваш бизнес</span></span><br>
+            <span class="w"><span>в <span class="teal">сети</span>.</span></span><br>
+            <span class="w"><span><span class="serif-accent">Видят</span> все.</span></span>
+          </h1>
+          <p class="hero-sub">Редизайн сайта + AI/GEO-оптимизация. Ваш сайт находят не только в Яндексе — его читают и цитируют ChatGPT, Алиса и Gemini.</p>
+          <div class="hero-cta">
+            <a class="btn btn-teal" href="#contacts" data-go="9">Обсудить проект <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#cases" data-go="5">Смотреть работы</a>
+          </div>
+        </div>
+        <div class="hero-orb" aria-hidden="true">
+          <i class="ring"></i><i class="ring r2"></i>
+          <img src="assets/logo.png" alt="">
+          <span class="tag t1"><b>0</b> ошибок · валидатор Google</span>
+          <span class="tag t2"><b>9/9</b> роботов видят сайт</span>
+          <span class="tag t3">Schema.org · llms.txt · адаптив</span>
+        </div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">листайте<i></i></div>
+    </div>
+  </section>
+
+  <!-- 1 MANIFESTO: full-screen typography -->
+  <section class="scene mani fx-reveal" id="ai" data-title="Нейросети" data-bg="1">
+    <div class="scene__bg mani-bglines"></div>
+    <div class="scene__inner">
+      <div class="wrap stagger" style="display:flex;flex-direction:column;align-items:center">
+        <p class="eyebrow">Почему это важно сейчас</p>
+        <h2 class="mani-big">Сайт находят уже не только в Яндексе — его читают <em>нейросети</em></h2>
+        <div class="mani-row">
+          <span class="chip"><i></i>ChatGPT</span>
+          <span class="chip"><i></i>Яндекс Алиса</span>
+          <span class="chip"><i></i>Gemini</span>
+          <span class="chip"><i></i>Яндекс</span>
+          <span class="chip"><i></i>Google</span>
+        </div>
+        <p class="mani-note">Люди спрашивают «какой нотариус рядом» или «где хорошая стоматология» у ИИ-ассистента и получают готовый ответ. Чтобы попасть в него, сайт должен быть понятен машинам: структура данных, открытый доступ роботам, чистый код. Мы делаем именно это.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 PROOF: one big number -->
+  <section class="scene proof fx-slide" id="proof" data-title="Доказательство" data-bg="1">
+    <div class="scene__bg"></div>
+    <div class="scene__inner">
+      <div class="wrap proof-grid stagger">
+        <div class="proof-num" aria-label="ноль">0</div>
+        <div class="proof-side">
+          <p class="eyebrow">Проверяемый факт, а не обещание</p>
+          <h2 class="h2">ошибок в валидаторе структурированных данных Google</h2>
+          <p class="lead">Каждый наш сайт проходит проверку Google Rich Results Test и открыт для роботов: страницу целиком получают все 9 поисковых и AI-краулеров, которые мы проверяем.</p>
+          <div class="proof-stats">
+            <div class="card"><b>9 из 9</b><span>поисковых и AI-роботов получают страницу целиком</span></div>
+            <div class="card"><b>Schema.org</b><span>разметка организации, услуг и FAQ без ошибок</span></div>
+          </div>
+          <p class="proof-foot">Позиции в выдаче и трафик не обещаем — они зависят от рынка. Техническую видимость гарантируем договором.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 SERVICES: grid -->
+  <section class="scene fx-stack" id="services" data-title="Услуги" data-bg="2">
+    <div class="scene__bg" style="background:linear-gradient(180deg,rgba(14,51,47,.6),rgba(7,31,28,.2))"></div>
+    <div class="scene__inner">
+      <div class="wrap">
+        <div class="svc-head">
+          <div>
+            <p class="eyebrow">Что мы делаем</p>
+            <h2 class="h2">Полный стек присутствия в сети</h2>
+          </div>
+          <p class="lead" style="max-width:34ch">Шесть направлений, которые работают как один механизм — от первого клика до повторного обращения.</p>
+        </div>
+        <div class="svc-grid stagger">
+          <div class="card svc"><span class="n">01</span><h3>Редизайн сайта</h3><p>Адаптив под любой экран, HTTPS, скорость в зелёной зоне, тёмная и светлая тема. Сайт, который не стыдно показать.</p></div>
+          <div class="card svc"><span class="n">02</span><h3>Умные сайты</h3><p>Онлайн-запись с уведомлениями, калькуляторы, личные кабинеты. Клиент сам оставляет заявку — без звонков.</p></div>
+          <div class="card svc hot"><span class="n">03</span><h3>AI/GEO-оптимизация</h3><p>llms.txt, Schema.org, доступ AI-краулерам. Чтобы ChatGPT, Алиса и Gemini понимали и цитировали ваш бизнес.</p></div>
+          <div class="card svc"><span class="n">04</span><h3>Автоматизация</h3><p>Формы с уведомлениями в Telegram, оплата онлайн, CRM, авто-ответы. Сайт работает, пока вы заняты делом.</p></div>
+          <div class="card svc"><span class="n">05</span><h3>Боты и чат-боты</h3><p>Telegram и MAX, чат-боты на сайте, включая AI-ботов. Отвечают клиентам и принимают заказы 24/7.</p></div>
+          <div class="card svc"><span class="n">06</span><h3>Ведение и соцсети</h3><p>Контент, SEO-тексты, акции. ВКонтакте, Telegram, MAX: стиль, сторис-шаблоны, авторассылки.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 PROCESS: 5 steps -->
+  <section class="scene fx-slide" id="process" data-title="Процесс" data-bg="2">
+    <div class="scene__bg"></div>
+    <div class="scene__inner">
+      <div class="wrap">
+        <div class="proc-head">
+          <p class="eyebrow">Как работаем</p>
+          <h2 class="h2">Пять шагов от аудита до запуска</h2>
+        </div>
+        <div class="steps stagger">
+          <div class="step"><div class="d">01</div><h3>Аудит невидимости</h3><p>Проверяем сайт по 40 параметрам: скорость, SEO, AI-видимость, Schema, мобильная версия.</p></div>
+          <div class="step"><div class="d">02</div><h3>Редизайн</h3><p>Новый сайт на современном стеке: адаптив, плавный скролл, тёмная и светлая тема, скорость.</p></div>
+          <div class="step"><div class="d">03</div><h3>AI/GEO</h3><p>llms.txt, Schema.org, доступ AI-краулерам, структура под генеративный поиск.</p></div>
+          <div class="step"><div class="d">04</div><h3>Запуск</h3><p>Домен, HTTPS, аналитика, тесты на всех устройствах. Сопровождаем первые недели.</p></div>
+          <div class="step"><div class="d">05</div><h3>Ведение</h3><p>Обновления, новый контент, мониторинг, поддержка. Сайт растёт вместе с бизнесом.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 CASES: real screenshots -->
+  <section class="scene fx-zoom" id="cases" data-title="Кейсы" data-bg="0">
+    <div class="scene__bg"></div>
+    <div class="scene__inner">
+      <div class="wrap">
+        <div class="cases-head">
+          <div>
+            <p class="eyebrow">Работы</p>
+            <h2 class="h2">Живые сайты, не макеты</h2>
+          </div>
+          <p class="lead" style="max-width:40ch">Три сайта нотариальных контор Санкт-Петербурга: онлайн-запись, Schema.org, 0 ошибок в валидаторе, тёмная тема, три языка.</p>
+        </div>
+        <div class="cases stagger">
+          <a class="case" href="https://kristall2002-art.github.io/notary-tarakanovsky/" target="_blank" rel="noopener">
+            <div class="browser"><img src="assets/cases/tarakanovsky-desk.jpg" alt="Сайт нотариуса Таракановского — десктоп" loading="lazy"></div>
+            <div class="phone"><img src="assets/cases/tarakanovsky-mob.jpg" alt="" loading="lazy"></div>
+            <div class="meta"><div><b>Нотариус Таракановский</b><small>Сайт + онлайн-запись</small></div><span class="go">Открыть ↗</span></div>
+          </a>
+          <a class="case" href="https://kristall2002-art.github.io/notary-kornilov/" target="_blank" rel="noopener">
+            <div class="browser"><img src="assets/cases/kornilov-desk.jpg" alt="Сайт нотариуса Корнилова — десктоп" loading="lazy"></div>
+            <div class="phone"><img src="assets/cases/kornilov-mob.jpg" alt="" loading="lazy"></div>
+            <div class="meta"><div><b>Нотариус Корнилов</b><small>Сайт + онлайн-запись</small></div><span class="go">Открыть ↗</span></div>
+          </a>
+          <a class="case" href="https://kristall2002-art.github.io/notary-burchalkin/" target="_blank" rel="noopener">
+            <div class="browser"><img src="assets/cases/burchalkin-desk.jpg" alt="Сайт нотариуса Бурчалкина — десктоп" loading="lazy"></div>
+            <div class="phone"><img src="assets/cases/burchalkin-mob.jpg" alt="" loading="lazy"></div>
+            <div class="meta"><div><b>Нотариус Бурчалкин</b><small>Сайт + онлайн-запись</small></div><span class="go">Открыть ↗</span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 COMPARE -->
+  <section class="scene fx-reveal" id="compare" data-title="Сравнение" data-bg="2">
+    <div class="scene__bg"></div>
+    <div class="scene__inner">
+      <div class="wrap cmp-grid stagger">
+        <div>
+          <p class="eyebrow">Почему «в сети»</p>
+          <h2 class="h2">Обычный сайт и сайт от нас</h2>
+          <p class="lead">Разница не в картинках, а в том, кто и как ваш сайт видит: люди на телефоне, поисковики и нейросети.</p>
+        </div>
+        <div class="cmp">
+          <div class="th">Критерий</div><div class="th">Обычный сайт</div><div class="th ours">Сайт от «в сети»</div>
+          <div class="crit">Нейросети</div><div class="no">Невидим для ChatGPT и Алисы</div><div class="yes">llms.txt + Schema.org + AI-роботы</div>
+          <div class="crit">Мобильная версия</div><div class="no">Съезжает на телефоне</div><div class="yes">Точно на любом экране</div>
+          <div class="crit">Скорость</div><div class="no">Медленно — клиенты уходят</div><div class="yes">Зелёная зона Core Web Vitals</div>
+          <div class="crit">Запись и заявки</div><div class="no">Только телефон</div><div class="yes">Онлайн-запись, уведомления в Telegram</div>
+          <div class="crit">Боты</div><div class="no">Отдельный подрядчик</div><div class="yes">Telegram / MAX включены</div>
+          <div class="crit">Ведение</div><div class="no">Сделали — забыли</div><div class="yes">Регулярно обновляем и ведём</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 PRICING -->
+  <section class="scene fx-stack" id="pricing" data-title="Тарифы" data-bg="1">
+    <div class="scene__bg" style="background:linear-gradient(180deg,rgba(7,31,28,.2),rgba(14,51,47,.7))"></div>
+    <div class="scene__inner">
+      <div class="wrap">
+        <div class="tar-head">
+          <p class="eyebrow" style="justify-content:center">Тарифы</p>
+          <h2 class="h2">Прозрачная стоимость</h2>
+          <p class="lead">Фиксированная цена проекта плюс ежемесячное ведение. Без скрытых платежей.</p>
+        </div>
+        <div class="tariffs stagger">
+          <div class="card tar">
+            <h3>Старт</h3>
+            <div class="price">35 000 ₽<small>разово · + 6 000 ₽/мес ведение</small></div>
+            <ul><li>Адаптивный сайт до 7 страниц</li><li>Тёмная / светлая тема</li><li>HTTPS + скорость</li><li>Базовый SEO + Schema.org</li><li>llms.txt + robots.txt для AI</li><li>Ведение: 2 обновления в месяц</li></ul>
+            <a class="btn btn-ghost" href="https://t.me/vseti_agency_bot" target="_blank" rel="noopener">Заказать</a>
+          </div>
+          <div class="card tar hit">
+            <h3>Бизнес</h3>
+            <div class="price">60 000 ₽<small>разово · + 12 000 ₽/мес ведение</small></div>
+            <ul><li>Всё из тарифа Старт</li><li>До 15 страниц</li><li>Полная AI/GEO-оптимизация</li><li>Онлайн-запись / калькулятор</li><li>Telegram-бот для заявок</li><li>Ведение: 6 обновлений + контент</li></ul>
+            <a class="btn btn-teal" href="https://t.me/vseti_agency_bot" target="_blank" rel="noopener">Заказать</a>
+          </div>
+          <div class="card tar">
+            <h3>Всё включено</h3>
+            <div class="price">120 000 ₽<small>разово · + 25 000 ₽/мес ведение</small></div>
+            <ul><li>Всё из тарифа Бизнес</li><li>Без ограничений по страницам</li><li>Telegram-канал + боты MAX</li><li>SMM: ВКонтакте + Telegram</li><li>Сторис-шаблоны и посты</li><li>Выделенный менеджер, поддержка 24/7</li></ul>
+            <a class="btn btn-ghost" href="https://t.me/vseti_agency_bot" target="_blank" rel="noopener">Заказать</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 FAQ -->
+  <section class="scene fx-slide" id="faq" data-title="FAQ" data-bg="1">
+    <div class="scene__bg"></div>
+    <div class="scene__inner">
+      <div class="wrap faq-grid">
+        <div>
+          <p class="eyebrow">Частые вопросы</p>
+          <h2 class="h2">Снимаем возражения</h2>
+          <p class="lead">Коротко о сроках, гарантиях и о том, что останется у вас после проекта.</p>
+        </div>
+        <div class="faq-list stagger">
+          <div class="q open"><button type="button">Сколько времени займёт редизайн?</button><div class="a"><p>«Старт» — от 14 дней, «Бизнес» — от 21 дня, «Всё включено» — от 30 дней. Сроки фиксируем в договоре; задержка по нашей вине — компенсация из абонентской платы.</p></div></div>
+          <div class="q"><button type="button">Что такое AI/GEO и зачем оно мне?</button><div class="a"><p>Когда человек спрашивает у ChatGPT или Алисы «нотариус рядом», ответ собирается из сайтов, понятных машинам. llms.txt, Schema.org и открытый robots.txt для AI-краулеров делают ваш сайт таким источником. GEO — это SEO эпохи ИИ.</p></div></div>
+          <div class="q"><button type="button">У меня уже есть сайт — нужен ли редизайн?</button><div class="a"><p>Не всегда. Начинаем с бесплатного аудита: скорость, адаптив, SEO, AI-видимость. Если сайт технически здоров — хватит точечной GEO-оптимизации. Честно скажем, что нужно, а что нет.</p></div></div>
+          <div class="q"><button type="button">Есть ли гарантии результата?</button><div class="a"><p>Гарантируем техническое качество по договору: скорость в зелёной зоне, корректная Schema.org, рабочий llms.txt, адаптив. Позиции и трафик зависят от рынка — их не обещаем.</p></div></div>
+          <div class="q"><button type="button">Работаете с другими городами?</button><div class="a"><p>Да, по всей России и за рубежом, полностью удалённо: договор, брифинг и приёмка — в мессенджере или по видеосвязи.</p></div></div>
+          <div class="q"><button type="button">Что после окончания ведения?</button><div class="a"><p>Сайт остаётся вашим: исходники, доступы к хостингу и домену. Никаких платформ, к которым нет ключей.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 CONTACTS -->
+  <section class="scene fx-zoom" id="contacts" data-title="Контакты" data-bg="0">
+    <div class="scene__bg"></div>
+    <div class="scene__inner">
+      <div class="wrap ct-grid stagger">
+        <div>
+          <p class="eyebrow">Связаться</p>
+          <h2 class="ct-title">Напишите — <span class="teal">ответим</span> в течение дня</h2>
+          <p class="lead" style="margin-top:14px">Работаем по всей России, полностью удалённо. Выберите удобный канал.</p>
+          <div class="ct-foot"><span>© 2026 веб-агентство «в сети»</span><span>Прототип: постраничное перелистывание</span></div>
+        </div>
+        <div class="ct-list">
+          <a class="card ct" href="https://t.me/vseti_agency_bot" target="_blank" rel="noopener">
+            <span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg></span>
+            <span><b>Telegram-бот — быстрая заявка</b><small>@vseti_agency_bot · ответит за секунды</small></span><span class="arr">→</span>
+          </a>
+          <a class="card ct" href="https://t.me/vseti_site" target="_blank" rel="noopener">
+            <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l18-7-4 16-5-5-4 3v-5l8-6-10 5z"/></svg></span>
+            <span><b>Telegram-канал «в сети»</b><small>@vseti_site · кейсы, советы, новости</small></span><span class="arr">→</span>
+          </a>
+          <a class="card ct" href="mailto:site_vseti@mail.ru">
+            <span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+            <span><b>Почта</b><small>site_vseti@mail.ru</small></span><span class="arr">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- fixed bottom action bar -->
+<nav id="bar" aria-label="Быстрые действия">
+  <div class="bar-in">
+    <a href="mailto:site_vseti@mail.ru" class="primary"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Написать</a>
+    <a href="https://t.me/vseti_site" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 11l18-7-4 16-5-5-4 3v-5l8-6-10 5z"/></svg>Канал</a>
+    <a href="https://t.me/vseti_agency_bot" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg>Бот</a>
+    <a href="#cases" data-go="5"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg>Работы</a>
+    <a href="#pricing" data-go="7"><svg viewBox="0 0 24 24"><path d="M20 12l-8 8-9-9V4h7l10 8z"/><circle cx="8" cy="8" r="1.4"/></svg>Тарифы</a>
+  </div>
+</nav>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
